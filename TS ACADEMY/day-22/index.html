@@ -1,0 +1,78 @@
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+<p id="demo"></p>
+<p id="hobbyResult"></p>
+<p id="demiResult"></p> 
+<p id="totalResult"></p>
+
+<script>
+const hobbies = ["Coding", "Writing", "Reading", "Sports", "Creating"]
+document.getElementById("demo").innerHTML = hobbies[0] + "<br>" + hobbies.length;
+</script>
+
+<script>
+const fruits = ["Banana", "Orange", "Apple"];
+document.getElementById("demo").innerHTML = fruits;
+
+function myFunction() {
+  fruits.push("Lemon"); + "<br>" + fruits.pop()   
+  document.getElementById("demo").innerHTML = fruits;
+}
+</script>
+
+<script>
+let text = "";
+
+let number = 7;
+
+for (let i = 1; i <=12; i++) {
+  text += number + " x " + i + " = " + (number * i) + "<br>";
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+<script>
+const myHobbies = ["Coding", "Writing", "Reading", "Sports", "Creating"];
+
+let hobbyText = "";
+
+for (const hobby of myHobbies) {
+  hobbyText += hobby + "<br>";
+}
+document.getElementById("hobbyResult").innerHTML = hobbyText;
+</script>
+
+<script>
+let demiText = "";
+
+let i = 5;
+while (i >= 1) {
+  demiText += i + "<br>";
+  i--;
+}
+
+demiText += "Go!";
+
+document.getElementById("demiResult").innerHTML = demiText;
+</script>
+
+<script>
+    let totalText = "";
+
+    const numbers = [1, 2, 3, 4, 5];
+
+    let total = 0;
+
+    for (const number of numbers) {
+        total += number;
+    }
+
+    totalText = "The total is: " + total;
+
+    document.getElementById("totalResult").innerHTML = totalText;
+</script>
+</body>
+</html>
